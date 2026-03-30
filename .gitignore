@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+data/raw/
+data/processed/
+*.zip
+*.bin
+*.meta
+*.db
+# Data & Indices (Too large for GitHub)
+data/processed/*.bin
+data/processed/*.pkl
+data/raw/*.csv
+*.db
+
+# Reports & Logs
+data/reports/*.png
+data/reports/*.csv
+logs/
+
+# Environment
+.env
+
+# python scripts
+main.py
+s.ipynb
+initialize_rag.pydata/raw/
+data/processed/
+*.zip
+*.bin
+*.db
+__pycache__/
