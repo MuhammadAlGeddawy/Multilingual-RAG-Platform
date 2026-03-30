@@ -27,30 +27,8 @@ To set up the Multilingual RAG Platform, follow these steps:
 ## Usage
 To use the platform, run the following command:
 ```bash
-python main.py
+python -m uvicorn src.api.main:app
 ```
 
 Once the server is running, you can access the application through a web browser at `http://localhost:5000`.
 
-## Contributing
-If you wish to contribute to the project, please follow these steps:
-1. Fork the repository.
-2. Create a new branch for your feature:
-   ```bash
-   git checkout -b feature/YourFeature
-   ```
-3. Commit your changes:
-   ```bash
-   git commit -m 'Add some feature'
-   ```
-4. Push to the branch:
-   ```bash
-   git push origin feature/YourFeature
-   ```
-5. Open a Pull Request.
-
-## License
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## Contact
-For inquiries, please reach out to [your-email@example.com](mailto:your-email@example.com).
